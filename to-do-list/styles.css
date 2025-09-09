@@ -1,0 +1,45 @@
+* {
+    margin: 0 auto;
+    padding: 0 auto;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: arial, Helvetica, sans-serif;
+    background-color: royalblue;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.container {
+    background-color: #F1F1F1;
+    padding: 30px 40px;
+    border-radius: 8px;
+    max-width: 400px;
+    width: 100%;
+
+}
+
+
+h1{
+    text-align: center;
+    margin-bottom: flex;
+    gap:10px;
+}
+
+.input-container{
+    display: flex;
+    gap: 10px;              
+}
+
+input{
+    flex: 1;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    
+}
